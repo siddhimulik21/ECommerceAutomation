@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE suite SYSTEM
+        "https://testng.org/testng-1.0.dtd">
+
+<suite name="ECommerceSuite">
+
+    <test name="Login Tests">
+        <classes>
+            <class name="Ecommerce.automation.ECommerceAutomation.LoginTest"/>
+        </classes>
+    </test>
+
+    <test name="Search Tests">
+        <classes>
+            <class name="Ecommerce.automation.ECommerceAutomation.SearchTest"/>
+        </classes>
+    </test>
+
+    <test name="Product Tests">
+        <classes>
+            <class name="Ecommerce.automation.ECommerceAutomation.ProductTest"/>
+        </classes>
+    </test>
+
+    <test name="Cart Tests">
+        <classes>
+            <class name="Ecommerce.automation.ECommerceAutomation.CartTest"/>
+        </classes>
+    </test>
+
+    <test name="Logout Tests">
+        <classes>
+            <class name="Ecommerce.automation.ECommerceAutomation.LogoutTest"/>
+        </classes>
+    </test>
+
+</suite>
